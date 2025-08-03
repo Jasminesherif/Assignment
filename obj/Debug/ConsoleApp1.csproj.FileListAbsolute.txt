@@ -1,0 +1,7 @@
+C:\Users\Jasmine\Desktop\nWeave\Assignment 1; From Concepts to Code – Day 1 Tech Foundations\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Jasmine\Desktop\nWeave\Assignment 1; From Concepts to Code – Day 1 Tech Foundations\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\Jasmine\Desktop\nWeave\Assignment 1; From Concepts to Code – Day 1 Tech Foundations\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\Jasmine\Desktop\nWeave\Assignment 1; From Concepts to Code – Day 1 Tech Foundations\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\Jasmine\Desktop\nWeave\Assignment 1; From Concepts to Code – Day 1 Tech Foundations\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Jasmine\Desktop\nWeave\Assignment 1; From Concepts to Code – Day 1 Tech Foundations\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\Jasmine\Desktop\nWeave\Assignment 1; From Concepts to Code – Day 1 Tech Foundations\ConsoleApp1\obj\Debug\ConsoleApp1.pdb
